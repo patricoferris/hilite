@@ -77,14 +77,15 @@ let rec highlight_tokens i spans line = function
   | [] -> List.rev spans
   | tok :: toks ->
       let j = TmLanguage.ending tok in
-      assert (j > i);
-      let text = String.sub line i (j - i) in
-      let scope =
-        match TmLanguage.scopes tok with
-        | [] -> []
-        | scope :: _ -> String.split_on_char '.' scope
-      in
-      highlight_tokens j ((scope, text) :: spans) line toks
+      if j <= i then []
+      else
+        let text = String.sub line i (j - i) in
+        let scope =
+          match TmLanguage.scopes tok with
+          | [] -> []
+          | scope :: _ -> String.split_on_char '.' scope
+        in
+        highlight_tokens j ((scope, text) :: spans) line toks
 
 let highlight_string t grammar stack str =
   let lines = String.split_on_char '\n' str in
