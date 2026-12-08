@@ -4,6 +4,9 @@ type error = [ `Unknown_lang of string ]
 (** Error type for catching code blocks with languages not supported by the
     provided collection of textmate grammars. *)
 
+val pp_error : Format.formatter -> error -> unit
+(** A pretty printer for errors. *)
+
 type tm_lookup_method = [ `Name | `Scope_name | `Filetype ]
 (** Methods for looking up grammars, see {! TmLanguage} for the various
     functions. *)
@@ -49,4 +52,6 @@ module Grammars : sig
   val opam : TmLanguage.yojson
   val shell : TmLanguage.yojson
   val diff : TmLanguage.yojson
+  val python : TmLanguage.yojson
+  val go : TmLanguage.yojson
 end

@@ -1,5 +1,8 @@
 type error = [ `Unknown_lang of string ]
 
+let pp_error ppf = function
+  | `Unknown_lang s -> Format.fprintf ppf "Unknown language %s" s
+
 let langs =
   [ "ocaml"; "dune"; "opam"; "sh"; "shell"; "diff"; "bash"; "python"; "go" ]
 

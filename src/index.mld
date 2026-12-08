@@ -44,7 +44,7 @@ Consult {! Hilite_markdown}.
 build-time syntax highlighting. Users most provided a collection of textmate
 grammars to the transformation function.
 
-Here we will use a predefined grammar that comes along with the `Hilite`
+Here we will use a predefined grammar that comes along with the {! Hilite}
 library.
 
 {@ocaml[
