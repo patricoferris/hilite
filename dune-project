@@ -5,7 +5,7 @@
 (generate_opam_files true)
 
 (source
- (uri git+https://git.sirref.org/hilite.git))
+ (uri git+https://git.sirref.org/hilite))
 
 (bug_reports https://github.com/patricoferris/hilite)
 

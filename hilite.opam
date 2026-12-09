@@ -36,4 +36,4 @@ build: [
     "@doc" {with-doc}
   ]
 ]
-dev-repo: "git+https://git.sirref.org/hilite.git"
+dev-repo: "git+https://git.sirref.org/hilite"
