@@ -5,7 +5,11 @@
 (generate_opam_files true)
 
 (source
- (github patricoferris/hilite))
+ (uri git+https://git.sirref.org/hilite.git))
+
+(bug_reports https://github.com/patricoferris/hilite)
+
+(homepage https://patrick.sirref.org/hilite)
 
 (cram enable)
 
@@ -19,10 +23,10 @@
 
 (package
  (name hilite)
- (synopsis "Build time syntax highlighting")
+ (synopsis "Build-time syntax highlighting")
  (tags ("syntax" "highlighting"))
  (description
-  "A library for adding syntax highlighting to OCaml-related code and outputing to HTML")
+  "An extensible library that uses textmate grammars to syntax highlight source code.")
  (depends
    ocaml
   (mdx (and (>= 2.4.1) :with-test))
