@@ -1,4 +1,4 @@
-## Unreleased
+## v0.6.0 (2026-12-09) Belfast, UK
 
 - Add an optional argument for supplying a class for `<pre>` elements (#33, @patricoferris)
 - Make `Hilite_markdown.transform` support ocaml-mdx syntax (#31, @patricoferris)
