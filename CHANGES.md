@@ -1,3 +1,7 @@
+## Unreleased
+
+- Lowercase the language in class names, so that MDX mode accepts blocks labelled OCaml (#38, @cuihtlauac)
+
 ## v0.6.0 (2026-12-09) Belfast, UK
 
 - Add an optional argument for supplying a class for `<pre>` elements (#33, @patricoferris)
