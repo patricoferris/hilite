@@ -1,0 +1,5 @@
+<pre><code><span class='OCaml-keyword'>let</span><span class='OCaml-source'> </span><span class='OCaml-entity-name-function-binding'>x</span><span class='OCaml-source'> </span><span class='OCaml-keyword-operator'>=</span><span class='OCaml-source'> </span><span class='OCaml-constant-numeric-decimal-integer'>1</span><span class='OCaml-source'>
+</span></code></pre>
+Invalid_argument "OCaml MDX mode"
+<pre><code><span class='Go-source'>x := </span><span class='Go-constant-numeric'>1</span><span class='Go-source'>
+</span></code></pre>
