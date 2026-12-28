@@ -1,5 +1,7 @@
-<pre><code><span class='OCaml-keyword'>let</span><span class='OCaml-source'> </span><span class='OCaml-entity-name-function-binding'>x</span><span class='OCaml-source'> </span><span class='OCaml-keyword-operator'>=</span><span class='OCaml-source'> </span><span class='OCaml-constant-numeric-decimal-integer'>1</span><span class='OCaml-source'>
+<pre><code><span class='ocaml-keyword'>let</span><span class='ocaml-source'> </span><span class='ocaml-entity-name-function-binding'>x</span><span class='ocaml-source'> </span><span class='ocaml-keyword-operator'>=</span><span class='ocaml-source'> </span><span class='ocaml-constant-numeric-decimal-integer'>1</span><span class='ocaml-source'>
 </span></code></pre>
-Invalid_argument "OCaml MDX mode"
-<pre><code><span class='Go-source'>x := </span><span class='Go-constant-numeric'>1</span><span class='Go-source'>
+<pre><code><span class='ocaml-mdx-hash'>#</span><span class='ocaml-source'> </span><span class='ocaml-constant-numeric-decimal-integer'>1</span><span class='ocaml-source'> </span><span class='ocaml-keyword-operator'>+</span><span class='ocaml-source'> </span><span class='ocaml-constant-numeric-decimal-integer'>1</span><span class='ocaml-keyword-other-ocaml punctuation-separator-terminator punctuation-separator'>;</span><span class='ocaml-keyword-other-ocaml punctuation-separator-terminator punctuation-separator'>;</span><span class='ocaml-source'>
+</span><span class='ocaml-keyword-operator'>-</span><span class='ocaml-source'> </span><span class='ocaml-keyword-other-ocaml punctuation-other-colon punctuation'>:</span><span class='ocaml-source'> </span><span class='ocaml-support-type'>int</span><span class='ocaml-source'> </span><span class='ocaml-keyword-operator'>=</span><span class='ocaml-source'> </span><span class='ocaml-constant-numeric-decimal-integer'>2</span><span class='ocaml-source'>
+</span></code></pre>
+<pre><code><span class='go-source'>x := </span><span class='go-constant-numeric'>1</span><span class='go-source'>
 </span></code></pre>

@@ -36,7 +36,7 @@ val src_code_to_html :
   (string, error) result
 (** [src_code_to_html ~lang src] will highlight the source code [src] in
     language [lang] and return a string of HTML using span's with keyword
-    classes.
+    classes. Each class starts with [lang] in lowercase, as in [ocaml-keyword].
 
     @param pre_class The class to assign the enclosing [<pre>] tag. *)
 
