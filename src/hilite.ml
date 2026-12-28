@@ -143,7 +143,7 @@ let src_code_to_pairs ?escape ?(lookup_method = `Name) ?tm ~lang src =
   | Some grammar ->
       Ok
         (highlight_string t grammar TmLanguage.empty src
-        |> mk_block ?escape lang)
+        |> mk_block ?escape (String.lowercase_ascii lang))
 
 let src_code_to_html ?escape ?lookup_method ?pre_class ?tm ~lang src =
   let pair_to_span (class_, content) =
